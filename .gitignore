@@ -11,3 +11,6 @@ wheels/
 
 #video dir
 videos/
+
+#env files
+.env
